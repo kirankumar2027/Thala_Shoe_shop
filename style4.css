@@ -1,0 +1,202 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body {
+  width: 100%;
+  height: 100%;
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+nav {
+  width: 100%;
+  height: 10%;
+  display: flex;
+  justify-content: space-between;
+  padding: 1rem 6rem;
+}
+nav #img {
+  width: 2rem;
+  height: 2.1rem;
+  border-radius: 50%;
+  display: flex;
+  -o-object-fit: cover;
+     object-fit: cover;
+  -o-object-position: center;
+     object-position: center;
+  overflow: hidden;
+  border: none;
+}
+nav img {
+  width: 3rem;
+  height: 2rem;
+}
+nav .profile {
+  display: flex;
+  gap: 1rem;
+  justify-content: space-between;
+}
+nav input {
+  padding: 1rem;
+  font-size: larger;
+  width: 8rem;
+  height: 2rem;
+  border-radius: 0.7rem;
+  border: 1px solid grey;
+}
+nav #cart {
+  padding: 0.2rem;
+  display: flex;
+  width: 3rem;
+  height: 2.1rem;
+  font-size: larger;
+  border-radius: 7px;
+  border: 1px solid grey;
+}
+nav #cart1 {
+  color: blue;
+}
+nav .menu {
+  padding: 1rem;
+  display: flex;
+  gap: 2rem;
+  opacity: 0.6;
+}
+nav a {
+  text-decoration: none;
+  color: black;
+  font-size: medium;
+}
+nav .logo {
+  display: flex;
+  padding: 1rem;
+}
+nav #orange {
+  color: rgb(255, 123, 0);
+}
+nav #blue {
+  color: rgb(26, 97, 230);
+}
+
+main {
+  padding: 2rem 7rem;
+}
+main h1 {
+  opacity: 0.7;
+}
+main .par {
+  width: 100%;
+  display: flex;
+  gap: 4rem;
+}
+main .par .name {
+  width: 49%;
+}
+main .par .name .table1 {
+  margin-top: 2rem;
+  width: 100%;
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+main .par .name .table1 th {
+  padding: 12px 10px;
+  text-align: left;
+  border-bottom: 1px solid #ddd;
+  font-weight: 400;
+  opacity: 0.6;
+  color: black;
+}
+main .par .name .table1 td {
+  padding: 12px 10px;
+  text-align: left;
+}
+main .par .table2 {
+  display: flex;
+  justify-content: space-between;
+  padding: 18px 12px;
+  margin-top: 2rem;
+  width: 35%;
+  height: 40vh;
+  border: 0.5px solid grey;
+  border-radius: 1rem;
+}
+main .par .table2 .detail {
+  width: 50%;
+  display: flex;
+  flex-direction: column;
+  gap: 1.2rem;
+}
+main .par .table2 .detail label {
+  font-size: 0.9rem;
+}
+main .par .table2 .detail input {
+  opacity: 0.3;
+  padding: 1rem;
+  font-size: larger;
+  border-radius: 1rem;
+  border: 1px solid gray;
+}
+main .par .table2 .detail p {
+  opacity: 0.5;
+}
+main .par .table2 .apply {
+  display: flex;
+  flex-direction: column;
+  gap: 1.2rem;
+}
+main .par .table2 .apply button {
+  margin-top: 2.5rem;
+  padding: 1rem;
+  background-color: rgb(26, 142, 243);
+  color: white;
+  border-radius: 1rem;
+  border: none;
+}
+main .par .table2 .apply p {
+  opacity: 0.5;
+}
+main .payment {
+  position: relative;
+  width: 100%;
+}
+main .payment .pay {
+  position: absolute;
+  display: flex;
+  align-items: center;
+  margin-top: 2rem;
+  left: 54%;
+  width: 35%;
+  padding: 1.5rem 2rem;
+  background-color: rgb(255, 123, 0);
+  border-radius: 1rem;
+  border: none;
+}
+main .payment .pay a {
+  position: absolute;
+  left: 35%;
+  bottom: 30%;
+  text-decoration: none;
+  color: white;
+  font-size: large;
+  font-weight: bold;
+}
+main .payment .payimg {
+  position: absolute;
+  margin-top: 8%;
+  left: 58%;
+  width: 35%;
+}
+main .payment .payimg img {
+  width: 25%;
+  height: 4vh;
+}
+main a {
+  text-decoration: none;
+  color: black;
+  font-size: large;
+  font-weight: 700;
+  position: absolute;
+  bottom: 7%;
+  opacity: 0.7;
+}/*# sourceMappingURL=style4.css.map */
